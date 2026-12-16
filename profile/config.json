@@ -4,8 +4,8 @@
   "role": "Full Stack Developer | AI Application Developer",
   "location": "Hyderabad, India",
   "photo": {
-    "source": "avatar.jpg",
-    "crop": { "left": 0.18, "top": 0, "size": 0.67 }
+    "source": "avatar-illustrated.jpg",
+    "crop": { "left": 0.125, "top": 0.125, "size": 0.75 }
   },
   "about": [
     { "message": "feat: building MediConnect, a Flutter healthcare app", "date": "2026-12" },

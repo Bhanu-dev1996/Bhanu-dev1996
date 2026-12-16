@@ -86,7 +86,8 @@ function mix(a,b,t){
   return '#'+toRGB(a).map((v,i)=>Math.round(v+(toRGB(b)[i]-v)*t).toString(16).padStart(2,'0')).join('');
 }
 function spread(a,count){return Array.from({length:count},(_,i)=>{const n=i*(a.length-1)/(count-1),j=Math.min(a.length-2,Math.floor(n));return mix(a[j],a[j+1],n-j)})}
-let portrait;
+const portraitResolution=72;
+let portraitPixels;
 try {
   const source=config.photo.source;
   let bytes;
@@ -100,9 +101,9 @@ try {
   const c=config.photo.crop??{left:0,top:0,size:1};
   const size=clamp(Math.round(side*c.size),1,side);
   const left=clamp(Math.round(m.width*c.left),0,m.width-size),top=clamp(Math.round(m.height*c.top),0,m.height-size);
-  const raw=await sharp(oriented).extract({left,top,width:size,height:size}).resize(40,40,{fit:'fill'}).removeAlpha().toColourspace('srgb').raw().toBuffer();
-  portrait=Array.from({length:1600},(_,i)=>[raw[i*3],raw[i*3+1],raw[i*3+2]]);
-}catch(e){console.warn('Photo unavailable; using a pixel monogram:',e.message);portrait=null}
+  const raw=await sharp(oriented).extract({left,top,width:size,height:size}).resize(portraitResolution,portraitResolution,{fit:'fill'}).removeAlpha().toColourspace('srgb').raw().toBuffer();
+  portraitPixels=Array.from({length:portraitResolution**2},(_,i)=>[raw[i*3],raw[i*3+1],raw[i*3+2]]);
+}catch(e){console.warn('Photo unavailable; using a pixel monogram:',e.message);portraitPixels=null}
 const lum = p=>.2126*p[0]+.7152*p[1]+.0722*p[2];
 const iconIndex=new Map(Object.values(simpleIcons).filter(v=>v?.slug&&v?.path).map(i=>[i.slug,i.path]));
 function icon(slug,x,y,size,fill){
@@ -161,17 +162,21 @@ const builders=[];
 const register=(id,alt,width,fn,url=null)=>builders.push({id,alt,width,fn,url});
 register('header',`${config.name} — ${config.role}, ${config.location}`,100,theme=>{
   const c=new Card(theme,1280,420,'Pixel portrait and profile header'),t=c.t,r=random(12);
-  const size=7.6,step=8.7,ox=35,oy=35;
+  const grid=portraitResolution,step=348/grid,size=step*.92,ox=35,oy=35;
   const shades=spread(theme==='light'?[t.squares[1],t.squares[2],t.squares[3],t.squares[4]]:[t.squares[1],t.squares[2],t.squares[3],t.squares[4]],7);
-  for(let y=0;y<40;y++)for(let x=0;x<40;x++){
-    const p=portrait?.[y*40+x],l=p?lum(p):0;
-    const central=Math.pow((x-19)/14,2)+Math.pow((y-17)/20,2)<1;
-    const neutral=p?Math.max(...p)-Math.min(...p)<28:false;
-    const isBg=p?(neutral&&l<87&&!central):!(pix.B[Math.floor(y/4)-1]?.[Math.floor(x/4)-2]==='1');
-    const brightness=clamp(l/215,0,1);
-    const level=clamp(Math.floor((theme==='light'?1-brightness:Math.pow(brightness,.68))*7),0,6);
-    c.square(ox+x*step,oy+y*step,size,t.squares[0]);
-    if(!isBg)c.square(ox+x*step,oy+y*step,size,shades[p?level:5],anim('pop',(x+y)/74*.9));
+  for(let y=0;y<grid;y++){
+    c.add(`<g ${anim('pop',y/grid*.9)}>`);
+    for(let x=0;x<grid;x++){
+      const p=portraitPixels?.[y*grid+x],l=p?lum(p):0;
+      const central=Math.pow((x-(grid-1)*.5)/(grid*.35),2)+Math.pow((y-(grid-1)*.43)/(grid*.5),2)<1;
+      const neutral=p?Math.max(...p)-Math.min(...p)<28:false;
+      const isBg=p?(neutral&&l<87&&!central):!(pix.B[Math.floor(y/(grid/10))-1]?.[Math.floor(x/(grid/10))-2]==='1');
+      const brightness=clamp(l/215,0,1);
+      const level=clamp(Math.floor((theme==='light'?1-brightness:Math.pow(brightness,.68))*7),0,6);
+      c.square(ox+x*step,oy+y*step,size,t.squares[0]);
+      if(!isBg)c.square(ox+x*step,oy+y*step,size,shades[p?level:5]);
+    }
+    c.add('</g>');
   }
   c.add(`<path d="M406 35V385" stroke="${t.border}" stroke-width="2"/>`);
   c.text(445,70,'@'+config.username,24,t.secondary);
