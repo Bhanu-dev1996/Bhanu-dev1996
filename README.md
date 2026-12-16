@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="assets/Profile%20Pic.jpeg" alt="Bhanu Shankar, Full Stack Developer" width="220"/>
+<img src="assets/Profile%20Pic.jpeg" alt="Bhanu Shankar" width="220"/>
+
+<img src="assets/hero.svg" alt="Bhanu Shankar, Full Stack Developer" width="100%"/>
 
 <img src="assets/about.svg" alt="About Bhanu" width="100%"/>
 
