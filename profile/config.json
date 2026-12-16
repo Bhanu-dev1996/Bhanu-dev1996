@@ -1,0 +1,50 @@
+{
+  "username": "Bhanu-dev1996",
+  "name": "BHANU",
+  "role": "Full Stack Developer | AI Application Developer",
+  "location": "Hyderabad, India",
+  "photo": {
+    "source": "avatar.jpg",
+    "crop": { "left": 0.18, "top": 0, "size": 0.67 }
+  },
+  "about": [
+    { "message": "feat: building MediConnect, a Flutter healthcare app", "date": "2026-12" },
+    { "message": "learn: exploring RAG, agentic AI and cloud services", "date": "2026-12" },
+    { "message": "build: developing QueueZero and NovaCRM", "date": "2026-11" },
+    { "message": "init: started my software development career", "date": "2020" }
+  ],
+  "stack": [
+    {"name":"React","icon":"react"},
+    {"name":"Next.js","icon":"nextdotjs"},
+    {"name":"JavaScript","icon":"javascript"},
+    {"name":"TypeScript","icon":"typescript"},
+    {"name":"HTML5","icon":"html5"},
+    {"name":"CSS3","icon":"css"},
+    {"name":"Tailwind CSS","icon":"tailwindcss"},
+    {"name":"Flutter","icon":"flutter"},
+    {"name":"Python","icon":"python"},
+    {"name":"FastAPI","icon":"fastapi"},
+    {"name":"PostgreSQL","icon":"postgresql"},
+    {"name":"Supabase","icon":"supabase"},
+    {"name":"LangChain","icon":"langchain"},
+    {"name":"LangGraph","icon":"langgraph"},
+    {"name":"Git","icon":"git"},
+    {"name":"Figma","icon":"figma"}
+  ],
+  "projects": [
+    {"name":"MediConnect","url":"https://github.com/Bhanu-dev1996/MediConnect","description":"Patient-facing healthcare app for visits, records and doctor discovery.","language":"Dart","tags":["Flutter","FastAPI","Supabase"]},
+    {"name":"QueueZero","url":"https://github.com/Bhanu-dev1996/QueueZero","description":"Digital queues with QR check-in, live tokens and WhatsApp alerts.","language":"Python","tags":["FastAPI","Next.js","Flutter"]},
+    {"name":"NovaCRM","url":"https://github.com/Bhanu-dev1996/NovaCRM","description":"CRM for contacts, deals, sales pipelines and workspace management.","language":"JavaScript","tags":["Next.js","FastAPI","Supabase"]},
+    {"name":"RecipeShare","url":"https://github.com/Bhanu-dev1996/RecipeShare","description":"A Next.js web project for discovering and sharing recipes.","language":"JavaScript","tags":["Next.js","React"]}
+  ],
+  "links": [
+    {"name":"GitHub","icon":"github","url":"https://github.com/Bhanu-dev1996"},
+    {"name":"LinkedIn","icon":"linkedin","url":"https://www.linkedin.com/in/bhanu-shankar1796"},
+    {"name":"Portfolio","icon":"globe","url":"https://bhanu-dev.netlify.app"},
+    {"name":"Email","icon":"mail","url":"mailto:bhanushankar474@gmail.com"}
+  ],
+  "colors": {
+    "light": {"card":"#FBF3EC","border":"#EAD3CC","text":"#1E0B0C","secondary":"#7A5E5A","squares":["#F1E2DD","#F7C6BF","#F08A80","#E1141A","#9A0B10"]},
+    "dark": {"card":"#140A0B","border":"#2E1A1C","text":"#FBF3EC","secondary":"#A98F8B","squares":["#24100F","#5A0D12","#9A1218","#E1141A","#FF5A5E"]}
+  }
+}
