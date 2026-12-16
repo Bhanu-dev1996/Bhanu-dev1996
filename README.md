@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi, I'm Bhanu 👋
 
-<!--
-**Bhanu-dev1996/Bhanu-dev1996** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Senior UI Developer** at Amzur Infotech · Hyderabad, India
+I build accessible, fast, well-designed web interfaces, and I'm now moving into AI-powered full-stack apps.
 
-Here are some ideas to get you started:
+[Portfolio](https://bhanushankar-portfolio.netlify.app) · [LinkedIn](https://linkedin.com/in/bhanu-shankar1796)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🛠 Tech Stack
+
+**Frontend:** React · TypeScript · Next.js · Angular · Tailwind CSS · shadcn/ui
+**Backend / Data:** FastAPI · Express · PostgreSQL · MySQL · Supabase
+**AI:** LangChain · ChromaDB (RAG) · Gemini
+**Design & Quality:** Figma · Adobe XD · WCAG accessibility
+**Also:** SAP ABAP
+
+---
+
+## 🚀 Featured Projects
+
+- **[Amzur AI Chat](link)**: AI chat app with RAG, natural-language-to-SQL and Google OAuth. *React, TypeScript, FastAPI, LangChain, Gemini, ChromaDB*
+- **[RevUp Lead Tracker](link)**: Full-stack sales CRM with role-based access, Google Workspace integration and Gemini sentiment analysis. *Next.js, React, Tailwind, Express, FastAPI, MySQL*
+- **[Knowledge Base Navigator](link)**: Conversational RAG over company policy documents. *FastAPI, LangChain, ChromaDB, pytest*
+- **[NovaCRM](link)**: CRM interface built with shadcn/ui. *Next.js, Tailwind, Supabase* (in progress)
+
+---
+
+## 🌱 Currently
+
+- Learning Python and FastAPI in depth
+- Building AI-powered apps with RAG and agents
+
+---
+
+## 📫 Let's connect
+
+Open to frontend and full-stack opportunities. Reach me on [LinkedIn](https://linkedin.com/in/bhanu-shankar1796).
