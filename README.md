@@ -1,38 +1,25 @@
-# Hi, I'm Bhanu 👋
+<div align="center">
 
-**Senior UI Developer** at Amzur Infotech · Hyderabad, India
-I build accessible, fast, well-designed web interfaces, and I'm now moving into AI-powered full-stack apps.
+<img src="assets/hero.svg" alt="Bhanu Shankar, Full Stack Developer" width="100%"/>
 
-[Portfolio](https://bhanushankar-portfolio.netlify.app) · [LinkedIn](https://linkedin.com/in/bhanu-shankar1796)
+<img src="assets/about.svg" alt="About Bhanu" width="100%"/>
 
----
+<img src="assets/stack.svg" alt="Tech stack" width="100%"/>
 
-## 🛠 Tech Stack
+<br/>
 
-**Frontend:** React · TypeScript · Next.js · Angular · Tailwind CSS · shadcn/ui
-**Backend / Data:** FastAPI · Express · PostgreSQL · MySQL · Supabase
-**AI:** LangChain · ChromaDB (RAG) · Gemini
-**Design & Quality:** Figma · Adobe XD · WCAG accessibility
-**Also:** SAP ABAP
+<a href="https://bhanu-dev.netlify.app"><img src="https://img.shields.io/badge/Portfolio-bhanu--dev.netlify.app-22d3ee?style=for-the-badge&labelColor=050a1c" alt="Portfolio"/></a>
+<a href="https://www.linkedin.com/in/bhanu-shankar1796"><img src="https://img.shields.io/badge/LinkedIn-Connect-a855f7?style=for-the-badge&labelColor=050a1c" alt="LinkedIn"/></a>
 
----
+</div>
 
-## 🚀 Featured Projects
+## Featured projects
 
-- **[Amzur AI Chat](link)**: AI chat app with RAG, natural-language-to-SQL and Google OAuth. *React, TypeScript, FastAPI, LangChain, Gemini, ChromaDB*
-- **[RevUp Lead Tracker](link)**: Full-stack sales CRM with role-based access, Google Workspace integration and Gemini sentiment analysis. *Next.js, React, Tailwind, Express, FastAPI, MySQL*
-- **[Knowledge Base Navigator](link)**: Conversational RAG over company policy documents. *FastAPI, LangChain, ChromaDB, pytest*
-- **[NovaCRM](link)**: CRM interface built with shadcn/ui. *Next.js, Tailwind, Supabase* (in progress)
+| Project | What it does | Stack |
+| --- | --- | --- |
+| [RevUp Lead Tracker](https://github.com/Bhanu-dev1996/REPO-NAME) | Sales CRM with pipelines, tasks and role-based access | Next.js, React 19, FastAPI, MySQL, Casbin |
+| [Amzur AI Chat](https://github.com/Bhanu-dev1996/REPO-NAME) | AI chat with RAG, NL-to-SQL and Google OAuth (AI Forge capstone) | React, TypeScript, FastAPI, LangChain, ChromaDB |
+| [Knowledge Base Navigator](https://github.com/Bhanu-dev1996/REPO-NAME) | Conversational RAG over company policy documents | FastAPI, LangChain, ChromaDB, pytest |
+| [NovaCRM](https://github.com/Bhanu-dev1996/REPO-NAME) | CRM interface built with shadcn/ui (in progress) | Next.js, Tailwind, Supabase |
 
----
-
-## 🌱 Currently
-
-- Learning Python and FastAPI in depth
-- Building AI-powered apps with RAG and agents
-
----
-
-## 📫 Let's connect
-
-Open to frontend and full-stack opportunities. Reach me on [LinkedIn](https://linkedin.com/in/bhanu-shankar1796).
+> Client work (Genesis CRM, Fan2MX Admin Console) is private, so there is no public code for it.
